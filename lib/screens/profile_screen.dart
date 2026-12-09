@@ -18,10 +18,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
   int favoriteCandiCount = 6;
 
   void signIn() {
-    setState(() {
-      isSignedIn = true;
-    });
-  }
+  //   setState(() {
+  //     isSignedIn = true;
+  //   });
+    Navigator.pushNamed(context, '/signin');
+   }
 
   void signOut() {
     setState(() {
